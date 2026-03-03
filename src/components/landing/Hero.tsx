@@ -1,4 +1,6 @@
-import { Link } from "react-router-dom";
+"use client";
+
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { CheckCircle2, FileText, MessageCircle } from "lucide-react";
 
@@ -22,14 +24,20 @@ export function Hero() {
               <span className="text-primary">One Place.</span>
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground max-w-xl mb-8 leading-relaxed">
-              Stop losing resources in WhatsApp groups. AcadEx gives every course a permanent, searchable academic home.
+              Stop losing resources in WhatsApp groups. AccTutor gives every course a permanent, searchable academic home.
             </p>
 
             <div className="flex flex-wrap gap-3 mb-8">
-              <Link to="/browse" className="rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors inline-flex items-center gap-2">
+              <Link
+                href="/browse"
+                className="rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors inline-flex items-center gap-2"
+              >
                 Browse Courses <span aria-hidden>→</span>
               </Link>
-              <Link to="/dashboard" className="rounded-xl border border-border px-6 py-3 text-sm font-semibold text-foreground hover:bg-muted transition-colors">
+              <Link
+                href="/dashboard"
+                className="rounded-xl border border-border px-6 py-3 text-sm font-semibold text-foreground hover:bg-muted transition-colors"
+              >
                 Upload a Resource
               </Link>
             </div>
@@ -79,7 +87,6 @@ export function Hero() {
                 </div>
               </div>
 
-              {/* Floating badges */}
               <motion.div
                 className="absolute -top-4 -right-4 rounded-xl bg-card border border-border shadow-md px-3 py-2 text-xs font-medium"
                 animate={{ y: [0, -8, 0] }}

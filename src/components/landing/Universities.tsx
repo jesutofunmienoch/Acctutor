@@ -1,3 +1,4 @@
+"use client";
 import { allUniversityNames } from "@/lib/mock-data";
 import { motion } from "framer-motion";
 

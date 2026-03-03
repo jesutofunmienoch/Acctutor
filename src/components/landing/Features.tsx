@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "framer-motion";
 
 const features = [
@@ -13,28 +15,16 @@ export function Features() {
   return (
     <section id="features" className="py-20 sm:py-28 bg-muted/30">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <motion.div
-          className="text-center mb-16"
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-        >
+        <motion.div className="text-center mb-16" initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
           <h2 className="text-3xl sm:text-4xl font-display font-extrabold text-foreground">
             Everything you need to ace your courses
           </h2>
           <p className="text-muted-foreground mt-3 max-w-lg mx-auto">Built specifically for the way Nigerian students study and share resources.</p>
         </motion.div>
-
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {features.map((f, i) => (
-            <motion.div
-              key={f.title}
-              className="rounded-xl border border-border bg-card p-6 card-hover"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.08 }}
-            >
+            <motion.div key={f.title} className="rounded-xl border border-border bg-card p-6 card-hover"
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.08 }}>
               <span className="text-3xl mb-4 block">{f.icon}</span>
               <h3 className="font-display font-bold text-base mb-2">{f.title}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">{f.desc}</p>

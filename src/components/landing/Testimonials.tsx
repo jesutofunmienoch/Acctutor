@@ -1,3 +1,4 @@
+"use client";
 import { testimonials } from "@/lib/mock-data";
 import { motion } from "framer-motion";
 import { UserAvatar } from "@/components/shared/UserAvatar";
